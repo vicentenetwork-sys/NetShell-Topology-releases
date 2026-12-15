@@ -47,8 +47,8 @@ in one click, with your own corporate Visio stencil**.
 |---|---|
 | 📥 **Import outputs** | Paste text or drop files with Cisco show outputs (IOS, IOS-XE, NX-OS, ASA), including NetShell Bulk Execution exports. A Commands window lists what to collect. |
 | 📋 **Baseline** | The device list from a CSV or XLSX (NSD layout included) fills names, IPs, models, serials, CPD and department. |
-| 🗺️ **Automatic layout** | Layered drawing with L3 and L2 buses, access switches as a tree under their parent, port tags as pills in the cable colour, port-channel rings and dashed redundant links. |
-| ✏️ **Edit by hand** | Drag cards (their lines follow), add or remove devices and links, Undo/Redo, Tidy lines, rulers and guides as in Visio. Your edits win over new imports. |
+| 🗺️ **Automatic layout** | Layered drawing with L3 and L2 buses, access switches as a tree under their parent, port tags as pills in the cable colour, port-channel rings, dashed redundant links and dotted wireless links. |
+| ✏️ **Edit by hand** | Drag cards (their lines follow), add or remove devices, links and notes, draw rectangles, ellipses, lines and arrows, Undo/Redo, Tidy lines, rulers and guides as in Visio. Your edits win over new imports. |
 | 🔎 **Find** | Ctrl+F finds a device by name, IP, model or serial, centres it and outlines it in orange. |
 | 🧾 **Inventory and Links** | Every device with its ports (up and free), port-channels and VLANs; every link with ports, speed and media, editable, with CSV export. |
 | 🔁 **Redundancy and departments** | HSRP/VRRP frames, CPD frames and department bands with a legend. |
