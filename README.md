@@ -28,7 +28,7 @@ in one click, with your own corporate Visio stencil**.
   <tr>
     <td width="33%" valign="top">
       <h3>🧭 Automatic</h3>
-      Reads CDP and LLDP neighbors, interfaces, port-channels, VLANs and HSRP/VRRP from Cisco IOS, IOS-XE, NX-OS and ASA outputs, and lays out the whole site.
+      Reads CDP and LLDP neighbors, interfaces, port-channels, VLANs and HSRP/VRRP from Cisco IOS, IOS-XE, NX-OS and ASA, HPE ProCurve / ArubaOS-Switch, Aruba AOS-CX, H3C / HPE Comware / 3Com, Huawei, Juniper, FortiGate, FortiSwitch, Palo Alto, A10 and F5 BIG-IP outputs, and lays out the whole site.
     </td>
     <td width="33%" valign="top">
       <h3>📐 Your look</h3>
@@ -45,16 +45,18 @@ in one click, with your own corporate Visio stencil**.
 
 | Feature | What it does |
 |---|---|
-| 📥 **Import outputs** | Paste text or drop files with Cisco show outputs (IOS, IOS-XE, NX-OS, ASA), including NetShell Bulk Execution exports. A Commands window lists what to collect. |
+| 📥 **Import outputs** | Paste text or drop files with Cisco (IOS, IOS-XE, NX-OS, ASA), HPE ProCurve / ArubaOS-Switch, Aruba AOS-CX, H3C / HPE Comware / 3Com, Huawei, Juniper, FortiGate, FortiSwitch, Palo Alto, A10 and F5 BIG-IP outputs, including NetShell Bulk Execution exports. A Commands window lists what to collect. |
 | 📋 **Baseline** | The device list from a CSV or XLSX (NSD layout included) fills names, IPs, models, serials, CPD and department. |
 | 🗺️ **Automatic layout** | Layered drawing with L3 and L2 buses, access switches as a tree under their parent, port tags as pills in the cable colour, port-channel rings, dashed redundant links and dotted wireless links. |
 | ✏️ **Edit by hand** | Drag cards (their lines follow), add or remove devices, links and notes, draw rectangles, ellipses, lines and arrows, Undo/Redo, Tidy lines, rulers and guides as in Visio. Your edits win over new imports. |
 | 🔎 **Find** | Ctrl+F finds a device by name, IP, model or serial, centres it and outlines it in orange. |
-| 🧾 **Inventory and Links** | Every device with its ports (up and free), port-channels and VLANs; every link with ports, speed and media, editable, with CSV export. |
-| 🔁 **Redundancy and departments** | HSRP/VRRP frames, CPD frames and department bands with a legend. |
+| 🧾 **Inventory and Links** | Every device with its ports (up and free), port-channels and VLANs; every link with ports, speed and media, editable. Export to Excel, change the inventory there and bring it back with a preview. |
+| 🔁 **Redundancy and departments** | HSRP/VRRP, VSX, MCLAG and firewall HA frames, CPD frames and department bands with a legend. |
+| 🚦 **Link alerts** | Warns when the two ends of a cable disagree on speed, duplex or port-channel, or when only one end announces it. |
+| 🧽 **Sanitize outputs** | Takes names, addresses, serials and passwords out of command outputs before you send them to someone. |
 | 🧩 **Stencil and icons** | Combine your .vssx stencils, pick each card's picture, add rules by model, import icons from a PowerPoint deck. |
-| 📤 **Visio and PDF** | Save writes the project, the .vsdx and the PDF of the current drawing version; Save new version never overwrites. Footer with object labels, L3 VLANs and the revision history. |
-| 🕓 **Versions** | Every drawing version (v1.0, v1.1…) is kept with its project, Visio and PDF. |
+| 📤 **Visio and PDF** | Save writes the project, the .vsdx and the PDF of the current drawing version; Save new version never overwrites. The cards can carry the device data (IP, model, serial) as Shape Data. Footer with object labels, L3 VLANs and the revision history. |
+| 🕓 **Versions** | Every drawing version (v1.0, v1.1…) is kept with its project, Visio and PDF. Compare two versions: what is new, removed or changed. |
 | 🎨 **Appearance** | NetShell's ribbon look, light and dark themes (System follows Windows); the drawing page stays white. |
 | 📖 **User Guide** | Built in: Documentation (F1). |
 
