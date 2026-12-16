@@ -57,6 +57,7 @@ in one click, with your own corporate Visio stencil**.
 | 🧩 **Stencil and icons** | Combine your .vssx stencils, pick each card's picture, add rules by model, import icons from a PowerPoint deck. |
 | 📤 **Visio and PDF** | Save writes the project, the .vsdx and the PDF of the current drawing version; Save new version never overwrites. The cards can carry the device data (IP, model, serial) as Shape Data. Footer with object labels, L3 VLANs and the revision history. |
 | 🕓 **Versions** | Every drawing version (v1.0, v1.1…) is kept with its project, Visio and PDF. Compare two versions: what is new, removed or changed. |
+| 📑 **Pages** | Split a big site into pages, by CPD, by department or with the devices you choose. A cable that leaves the page ends in a tag that takes you to the other one, also in the Visio, PDF and draw.io files. |
 | 🎨 **Appearance** | NetShell's ribbon look, light and dark themes (System follows Windows); the drawing page stays white. |
 | 📖 **User Guide** | Built in: Documentation (F1). |
 
