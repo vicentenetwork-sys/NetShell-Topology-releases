@@ -22,7 +22,7 @@
 CDP/LLDP and show-command outputs of the devices, add the device baseline (CSV or XLSX), and the app lays out the
 drawing on its own: routers and firewalls on top, the core, the L3 and L2 buses, the access switches as a tree, with
 port tags at both ends of every cable. Edit it by hand, keep every drawing version, and export **Visio (.vsdx) and PDF
-in one click, with your own corporate Visio stencil**.
+in one click, with the included Visio stencils or your own**.
 
 <table>
   <tr>
@@ -32,11 +32,11 @@ in one click, with your own corporate Visio stencil**.
     </td>
     <td width="33%" valign="top">
       <h3>📐 Your look</h3>
-      The drawing uses the masters of your own Visio stencil, on screen, in the PDF and in Visio. Card pictures, cable masters and model rules are yours to choose.
+      The drawing uses the masters of the included Visio stencils, or of your own, on screen, in the PDF and in Visio. Card pictures, cable masters and model rules are yours to choose.
     </td>
     <td width="33%" valign="top">
       <h3>🔒 Yours</h3>
-      Runs on your PC, with no cloud and no account. Projects stay in your folders; your stencil and icons are never part of the app.
+      Runs on your PC, with no cloud and no account. Projects stay in your folders; your own stencils and icons stay with you.
     </td>
   </tr>
 </table>
@@ -48,13 +48,19 @@ in one click, with your own corporate Visio stencil**.
 | 📥 **Import outputs** | Paste text or drop files with Cisco (IOS, IOS-XE, NX-OS, ASA), HPE ProCurve / ArubaOS-Switch, Aruba AOS-CX, H3C / HPE Comware / 3Com, Huawei, Juniper, FortiGate, FortiSwitch, Palo Alto, A10 and F5 BIG-IP outputs, including NetShell Bulk Execution exports. A Commands window lists what to collect. |
 | 📋 **Baseline** | The device list from a CSV or XLSX (NSD layout included) fills names, IPs, models, serials, CPD and department. |
 | 🗺️ **Automatic layout** | Layered drawing with L3 and L2 buses, access switches as a tree under their parent, port tags as pills in the cable colour, port-channel rings, dashed redundant links and dotted wireless links. |
-| ✏️ **Edit by hand** | Drag cards (their lines follow), add or remove devices, links and notes, draw rectangles, ellipses, lines and arrows, Undo/Redo, Tidy lines, rulers and guides as in Visio. Your edits win over new imports. |
+| ✏️ **Edit by hand** | Drag cards (their lines follow), lines and circuit boxes, and lock them so Re-layout keeps them; lines with right angles, straight (Shift: steps of 45°) or curved, one or several at once; line labels horizontal or vertical; add or remove devices, links and notes, draw rectangles, ellipses, lines and arrows, Undo/Redo, Tidy lines, rulers and guides as in Visio. Your edits win over new imports. |
 | 🔎 **Find** | Ctrl+F finds a device by name, IP, model or serial, centres it and outlines it in orange. |
 | 🧾 **Inventory and Links** | Every device with its ports (up and free), port-channels and VLANs; every link with ports, speed and media, editable. Export to Excel, change the inventory there and bring it back with a preview. |
+| 🏭 **Industrial rings** | Cisco REP segments drawn as a numbered ring, with the blocked port and any failure marked. |
 | 🔁 **Redundancy and departments** | HSRP/VRRP, VSX, MCLAG and firewall HA frames, CPD frames and department bands with a legend. |
+| 🏢 **CPDs and DMZ** | A site with two or more CPDs: each one on its side with its own buses, and the cables between them. DMZ switches between the routers and the firewalls. |
 | 🚦 **Link alerts** | Warns when the two ends of a cable disagree on speed, duplex or port-channel, or when only one end announces it. |
+| 🔗 **Same device** | Joins two records of one device, such as the baseline's and a neighbor's, and can separate them again. |
+| ✅ **Collection** | What was read from each device and what is missing, with the missing commands ready to copy, and the date of each device's outputs, with a warning for old ones. |
+| 🔐 **Password check** | Finds passwords, communities and keys in the outputs and takes them out before they go into the project. |
+| 🛟 **Recovery copy** | Keeps a copy of unsaved work and offers it back if the app or the PC stops. |
 | 🧽 **Sanitize outputs** | Takes names, addresses, serials and passwords out of command outputs before you send them to someone. |
-| 🧩 **Stencil and icons** | Combine your .vssx stencils, pick each card's picture, add rules by model, import icons from a PowerPoint deck. |
+| 🧩 **Stencil and icons** | Five Visio stencils included; add your own .vssx, pick each card's picture, add rules by model, import icons from a PowerPoint deck. |
 | 📤 **Visio and PDF** | Save writes the project, the .vsdx and the PDF of the current drawing version; Save new version never overwrites. The cards can carry the device data (IP, model, serial) as Shape Data. Footer with object labels, L3 VLANs and the revision history. |
 | 🕓 **Versions** | Every drawing version (v1.0, v1.1…) is kept with its project, Visio and PDF. Compare two versions: what is new, removed or changed. |
 | 📡 **Radio and dark fiber** | Point-to-point radios with a dish and an IP on each side, and spare fibers with their place on the patch panel. |
